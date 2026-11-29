@@ -29,7 +29,7 @@ npm install fnread-toc-engine
 # 或直接从本仓库 require('./src')
 ```
 
-要求 Node.js >= 18（用到 `node:test`、`URL`）。
+要求 Node.js >= 20（cheerio 1.2 的运行环境要求）。
 
 ## 快速开始
 
