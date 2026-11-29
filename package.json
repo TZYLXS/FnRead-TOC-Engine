@@ -1,0 +1,27 @@
+{
+  "name": "fnread-toc-engine",
+  "version": "0.1.0",
+  "description": "FnReader TOC 引擎：TXT 分章、章节号解析、目录清洗/排序/合并与 Legado ruleToc 解析",
+  "main": "src/index.js",
+  "bin": {
+    "fnread-toc": "bin/toc.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "toc",
+    "legado",
+    "novel",
+    "chapter",
+    "ebook",
+    "fnos"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}
